@@ -1,6 +1,6 @@
 FROM node:20-alpine
 
-ARG N8N_VERSION=1.107.4
+ARG N8N_VERSION=2.4.7
 
 # runtime deps
 RUN apk add --no-cache graphicsmagick tzdata libc6-compat
